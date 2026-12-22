@@ -21,7 +21,7 @@ with open('link-cu.txt', encoding='utf-8') as f:
 
 shutil.rmtree(OUT, ignore_errors=True)
 os.makedirs(OUT)
-for f in ('index.html', '404.html'):
+for f in ('index.html', '404.html', 'd80dba5add18b121c3c6398fd9546b40.txt'): # file .txt: khoá IndexNow (báo Bing gỡ link chết)
     shutil.copy(f, OUT)
 for src, dst in pages.items():
     url = html.escape(WWW + dst, quote=True)
