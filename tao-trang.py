@@ -17,7 +17,9 @@ with open('link-cu.txt', encoding='utf-8') as f:
     for line in f:
         p = line.split()
         if len(p) == 2 and p[0].startswith('/'):
-            pages.setdefault(p[0], p[1])
+            # Bài cẩm nang chưa đăng: đưa về link cũ bên www, bên đó tự chuyển đúng chỗ khi bài lên
+            ready = not p[1].startswith('/cam-nang/') or p[1] == '/cam-nang/' or p[1] in pages
+            pages.setdefault(p[0], p[1] if ready else p[0])
 
 shutil.rmtree(OUT, ignore_errors=True)
 os.makedirs(OUT)
