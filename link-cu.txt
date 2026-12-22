@@ -81,3 +81,17 @@
 /hello-world /cam-nang/
 /en/hello-world /cam-nang/
 /en/hello-world-2 /cam-nang/
+/tin-tuc/namsan-ky-niem-15-nam-thanh-lap /ve-chung-toi/
+/en/tin-tuc/namsan-ky-niem-15-nam-thanh-lap /en/ve-chung-toi/
+/doi-ngu /ve-chung-toi/
+/en/doi-ngu /en/ve-chung-toi/
+/dang-ky-lam-dai-ly /hop-tac/
+/en/dang-ky-lam-dai-ly /en/hop-tac/
+/flamingo-dai-lai-thien-duong-nghi-duong-gan-ha-noi /hanh-trinh/nghi-duong-flamingo-dai-lai-2n1d/
+/cam-nang-du-lich-da-lat-thanh-pho-mong-mo-giua-cao-nguyen-lam-vien /cam-nang/
+/kinh-nghiem-du-lich-vung-tau-tu-tuc /cam-nang/
+/hanh-trinh-kham-pha-ha-long-ket-noi-va-toa-sang-cung-namsan-travel /hanh-trinh/du-thuyen-ha-long-ngu-dem-2n1d/
+/category/cam-nang-du-lich /cam-nang/
+/en/category/cam-nang-du-lich /cam-nang/
+/category/hanh-trinh /hanh-trinh/
+/en/category/hanh-trinh /en/hanh-trinh/
