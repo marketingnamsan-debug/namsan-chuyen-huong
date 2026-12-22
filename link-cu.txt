@@ -95,3 +95,11 @@
 /en/category/cam-nang-du-lich /cam-nang/
 /category/hanh-trinh /hanh-trinh/
 /en/category/hanh-trinh /en/hanh-trinh/
+/san-pham-noi-bat /hanh-trinh/
+/en/san-pham-noi-bat /en/hanh-trinh/
+/zh /
+/ko /
+/zh/lien-he /
+/ko/lien-he /
+/zh/linh-vuc-hoat-dong /
+/ko/linh-vuc-hoat-dong /
